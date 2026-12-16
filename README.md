@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="img/favicon.png" width="96" alt="비트모 캐릭터">
+  <img src="img/logo.png" width="96" alt="비트모 로고">
 </p>
 
 <h1 align="center">비트모 BITMO</h1>
