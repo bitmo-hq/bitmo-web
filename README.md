@@ -80,5 +80,5 @@
 
 ## 저작권
 
-© 2026 비트모. 글 · 그림 · 캐릭터를 포함한 이 저장소의 내용은 따로 허락 없이 가져다 쓸 수 없어요.
+© 2027 비트모. 글 · 그림 · 캐릭터를 포함한 이 저장소의 내용은 따로 허락 없이 가져다 쓸 수 없어요.
 글꼴 [Galmuri](https://github.com/quiple/galmuri)는 SIL Open Font License 1.1을 따라요([`assets/Galmuri-OFL.md`](assets/Galmuri-OFL.md)).
