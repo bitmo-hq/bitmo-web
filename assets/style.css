@@ -224,3 +224,7 @@ footer .logo { font-size: 18px; }
   .marquee img { width: 240px; }
   .nav { gap: 16px; }
 }
+
+/* 메일 주소 옆 복사 단추 (assets/mail.js) */
+.copy-mail { margin-left: 6px; padding: 2px 9px; font: inherit; font-size: 13px; color: var(--ink-2); background: var(--card); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; vertical-align: 1px; }
+.copy-mail:hover { color: var(--ink); border-color: var(--ink-3); }
