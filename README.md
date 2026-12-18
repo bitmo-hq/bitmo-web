@@ -4,6 +4,8 @@
 
 <h1 align="center">비트모 BITMO</h1>
 
+<p align="center"><b>한국어</b> · <a href="README.en.md">English</a></p>
+
 <p align="center">
   <b>걸으면 코인, 꼼지락하면 티켓.</b><br>
   나랑 똑같이 저질체력인 도트 친구와 하루 5분부터 같이 움직이는 아이폰 · 애플워치 운동 습관 앱
@@ -47,6 +49,7 @@
 - **나만의 회원증**: 닉네임과 키운 친구를 증명사진처럼 한 장에. 그림으로 보내 자랑할 수도 있어요.
 - **사람 · 강아지 · 고양이**: 친구를 고르고, 배경 장면도 바꿔 입혀요.
 - **애플워치**: 손목에서도 같은 친구가 세트를 세어 줘요.
+- **한국어 · 영어**: 아이폰의 언어 설정을 따라가요.
 
 <p align="center">
   <img src="img/scene.png" width="560" alt="비트모 배경 장면">
@@ -74,7 +77,8 @@
 - 빌드 도구 없이 정적 HTML · CSS만 써요. GitHub Pages가 `main` 브랜치를 그대로 올려요.
 - 내 컴퓨터에서 보기: `python3 -m http.server 8765` 뒤 `http://localhost:8765`
 - 캐릭터 · 장면 · 앱 화면 그림(`img/`)은 비트모 앱에서 찍어 잘라 낸 것이에요.
-- 개인정보 처리방침 페이지는 원본 문서에서 `tools/build_privacy.py`로 만들어요.
+- 개인정보 처리방침 페이지는 원본 문서에서 `tools/build_privacy.py`로 만들어요(영어판 원본을 넣으면 `en/privacy/`).
+- 영어판 페이지는 `en/` 아래에 있어요(`/en/`, `/en/support/`, `/en/privacy/`).
 
 </details>
 

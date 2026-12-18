@@ -2,7 +2,8 @@
 """앱 저장소의 docs/PRIVACY_POLICY.md에서 게시할 본문만 뽑아 privacy/index.html로 만든다.
 
 쓰는 법: python3 tools/build_privacy.py <PRIVACY_POLICY.md 경로>
-게시할 본문은 "# 비트모 개인정보 처리방침"부터 "---"(문서 관리용 앞)까지다.
+        python3 tools/build_privacy.py <PRIVACY_POLICY_EN.md 경로>   # 영어판 → en/privacy/index.html
+게시할 본문은 "# 비트모 개인정보 처리방침"(영어판 "# Bitmo Privacy Policy")부터 "---"(문서 관리용 앞)까지다.
 """
 import html
 import re
@@ -22,8 +23,11 @@ def inline(text: str) -> str:
     return out
 
 
-def convert(md: str) -> tuple[str, str]:
-    start = md.index("# 비트모 개인정보 처리방침")
+TITLES = {"ko": "# 비트모 개인정보 처리방침", "en": "# Bitmo Privacy Policy"}
+
+
+def convert(md: str, lang: str = "ko") -> tuple[str, str]:
+    start = md.index(TITLES[lang])
     end = md.index("\n---", start)
     lines = md[start:end].splitlines()
     body: list[str] = []
@@ -61,7 +65,7 @@ def convert(md: str) -> tuple[str, str]:
         if not s:
             close_list()
             continue
-        if s.startswith("**시행일"):
+        if s.startswith(("**시행일", "**Effective date")):
             meta = inline(s.strip("*"))
             continue
         if s.startswith("## "):
@@ -82,11 +86,16 @@ def convert(md: str) -> tuple[str, str]:
 
 def main():
     src = Path(sys.argv[1])
-    meta, body = convert(src.read_text(encoding="utf-8"))
-    page = (ROOT / "tools" / "privacy_template.html").read_text(encoding="utf-8")
+    md = src.read_text(encoding="utf-8")
+    lang = "en" if TITLES["en"] in md else "ko"
+    meta, body = convert(md, lang)
+    template = "privacy_template_en.html" if lang == "en" else "privacy_template.html"
+    out = ROOT / ("en/privacy" if lang == "en" else "privacy") / "index.html"
+    page = (ROOT / "tools" / template).read_text(encoding="utf-8")
     page = page.replace("{{META}}", meta).replace("{{BODY}}", body)
-    (ROOT / "privacy" / "index.html").write_text(page, encoding="utf-8")
-    print("privacy/index.html 만듦")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(page, encoding="utf-8")
+    print(f"{out.relative_to(ROOT)} 만듦")
 
 
 if __name__ == "__main__":
