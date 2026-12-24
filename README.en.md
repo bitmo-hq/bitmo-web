@@ -52,7 +52,7 @@ No nagging, no guilt for missed days. Just what's on for today, on a single card
 - **English and Korean**: Bitmo follows your iPhone's language.
 
 <p align="center">
-  <img src="img/scene.png" width="560" alt="A Bitmo background scene">
+  <img src="img/scene-en.png" width="560" alt="A Bitmo background scene">
 </p>
 
 ## Your logs stay on your iPhone
