@@ -12,10 +12,10 @@
 </p>
 
 <p align="center">
-  <a href="https://bitmo.app/en/">Website</a> ·
-  <a href="https://bitmo.app/en/support/">Help</a> ·
-  <a href="https://bitmo.app/en/privacy/">Privacy policy</a> ·
-  <a href="mailto:support@bitmo.app">Contact</a>
+  <a href="https://bitmo.matstudio.dev/en/">Website</a> ·
+  <a href="https://bitmo.matstudio.dev/en/support/">Help</a> ·
+  <a href="https://bitmo.matstudio.dev/en/privacy/">Privacy policy</a> ·
+  <a href="mailto:support@matstudio.dev">Contact</a>
 </p>
 
 <p align="center">
@@ -59,11 +59,11 @@ No nagging, no guilt for missed days. Just what's on for today, on a single card
 
 No sign-up, no servers. Your workout, body, and step logs are stored only on your iPhone (and Apple Watch).
 Bitmo only reads your steps from the Health app, and saves workouts there if you want it to.
-The [privacy policy](https://bitmo.app/en/privacy/) spells out what goes where.
+The [privacy policy](https://bitmo.matstudio.dev/en/privacy/) spells out what goes where.
 
 ## Questions
 
-Common questions are collected in [Help](https://bitmo.app/en/support/). For anything else, just email [support@bitmo.app](mailto:support@bitmo.app).
+Common questions are collected in [Help](https://bitmo.matstudio.dev/en/support/). For anything else, just email [support@matstudio.dev](mailto:support@matstudio.dev).
 
 ---
 
@@ -72,7 +72,7 @@ Common questions are collected in [Help](https://bitmo.app/en/support/). For any
 
 <br>
 
-This repository is the source of the [bitmo.app](https://bitmo.app) website. It does not contain the app's code.
+This repository is the source of the [bitmo.matstudio.dev](https://bitmo.matstudio.dev) website. It does not contain the app's code.
 
 - Plain static HTML and CSS with no build step. GitHub Pages serves the `main` branch as is.
 - To view it locally: run `python3 -m http.server 8765`, then open `http://localhost:8765`.

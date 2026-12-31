@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bitmo.app/sitemap.xml
+Sitemap: https://bitmo.matstudio.dev/sitemap.xml

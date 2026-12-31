@@ -12,10 +12,10 @@
 </p>
 
 <p align="center">
-  <a href="https://bitmo.app">홈페이지</a> ·
-  <a href="https://bitmo.app/support/">도움말</a> ·
-  <a href="https://bitmo.app/privacy/">개인정보 처리방침</a> ·
-  <a href="mailto:support@bitmo.app">문의</a>
+  <a href="https://bitmo.matstudio.dev">홈페이지</a> ·
+  <a href="https://bitmo.matstudio.dev/support/">도움말</a> ·
+  <a href="https://bitmo.matstudio.dev/privacy/">개인정보 처리방침</a> ·
+  <a href="mailto:support@matstudio.dev">문의</a>
 </p>
 
 <p align="center">
@@ -59,11 +59,11 @@
 
 회원가입도, 서버도 없어요. 운동 · 몸 · 걸음 기록은 내 아이폰(과 애플워치) 안에만 저장돼요.
 걸음 수는 건강 앱에서 읽기만 하고, 운동은 원하면 건강 앱에 기록해요.
-무엇을 어디에 두는지는 [개인정보 처리방침](https://bitmo.app/privacy/)에 다 적어 뒀어요.
+무엇을 어디에 두는지는 [개인정보 처리방침](https://bitmo.matstudio.dev/privacy/)에 다 적어 뒀어요.
 
 ## 자주 묻는 것
 
-궁금한 점은 [도움말](https://bitmo.app/support/)에 모아 두었어요. 거기에 없는 건 [support@bitmo.app](mailto:support@bitmo.app)으로 편하게 보내 주세요.
+궁금한 점은 [도움말](https://bitmo.matstudio.dev/support/)에 모아 두었어요. 거기에 없는 건 [support@matstudio.dev](mailto:support@matstudio.dev)으로 편하게 보내 주세요.
 
 ---
 
@@ -72,7 +72,7 @@
 
 <br>
 
-이 저장소는 [bitmo.app](https://bitmo.app) 홈페이지의 소스예요. 앱 자체의 코드는 들어 있지 않아요.
+이 저장소는 [bitmo.matstudio.dev](https://bitmo.matstudio.dev) 홈페이지의 소스예요. 앱 자체의 코드는 들어 있지 않아요.
 
 - 빌드 도구 없이 정적 HTML · CSS만 써요. GitHub Pages가 `main` 브랜치를 그대로 올려요.
 - 내 컴퓨터에서 보기: `python3 -m http.server 8765` 뒤 `http://localhost:8765`
