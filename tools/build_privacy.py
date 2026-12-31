@@ -17,7 +17,8 @@ def inline(text: str) -> str:
     out = html.escape(text, quote=False)
     out = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", out)
     out = re.sub(r"`(.+?)`", r"\1", out)
-    out = re.sub(r"(support@bitmo\.app)", r'<a href="mailto:\1">\1</a>', out)
+    out = re.sub(r"(support@matstudio\.dev)", r'<a href="mailto:\1">\1</a>', out)
+    out = re.sub(r"\[([^\]]+)\]\((https://[^)\s]+)\)", r'<a href="\2">\1</a>', out)
     # 아직 채우지 않은 칸은 눈에 띄게
     out = re.sub(r"\[([^\]]+)\]", r'<mark>[\1]</mark>', out)
     return out
