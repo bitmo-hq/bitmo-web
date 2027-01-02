@@ -115,6 +115,11 @@ a.btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink);
   pointer-events: none;
 }
 
+/* 워치 틀 두 개 */
+.watches { display: flex; justify-content: center; gap: 22px; }
+.watch { width: min(190px, 46%); padding: 9px; background: var(--ink); border-radius: 46px; }
+.watch img { display: block; width: 100%; height: auto; border-radius: 38px; }
+
 /* ── 구역 머리 ── */
 section { padding: 72px 0; }
 .kicker { font-size: 14px; color: var(--blue); margin: 0 0 10px; }

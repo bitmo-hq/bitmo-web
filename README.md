@@ -52,6 +52,11 @@
 - **한국어 · 영어**: 아이폰의 언어 설정을 따라가요.
 
 <p align="center">
+  <img src="img/watch-1.png" width="180" alt="애플워치 첫 화면">
+  <img src="img/watch-2.png" width="180" alt="애플워치 운동 화면">
+</p>
+
+<p align="center">
   <img src="img/scene.png" width="560" alt="비트모 배경 장면">
 </p>
 
